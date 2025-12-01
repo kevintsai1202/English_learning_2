@@ -1,0 +1,29 @@
+# 待辦事項 (todolist.md)
+
+- [x] **初始化專案**
+    - [x] 使用 Vite 建立 React + TypeScript 專案
+    - [x] 設定基本 CSS 樣式與 Reset
+    - [x] 建立專案目錄結構 (components, pages, services, assets)
+- [x] **資源與資料處理**
+    - [x] 匯入 `assets` 圖片 (1-10.png)
+    - [x] 解析 `words.csv` 並建立資料載入服務 (DataService)
+    - [x] 定義 TypeScript Interfaces (Word, Level)
+- [x] **核心組件開發**
+    - [x] 開發 `WordButton` (支援點擊、發光特效)
+    - [x] 開發 `GameBoard` (顯示背景、配置單字位置)
+    - [x] 開發 `LevelSelect` (關卡選擇頁面)
+- [/] **遊戲邏輯實作**
+    - [x] 實作遊戲狀態管理 (GameState)
+    - [x] 實作點擊互動 (探索模式)
+    - [ ] 實作測驗模式 (聽音辨位)
+- [ ] **AI 整合 (Groq)**
+    - [ ] 申請/設定 Groq API Key (需確認)
+    - [ ] 實作 TTS Service (Text-to-Speech)
+    - [ ] 實作 STT Service (Speech-to-Text, Optional)
+- [ ] **UI/UX 優化**
+    - [ ] 加入震動回饋 (Navigator Vibrate API)
+    - [ ] 加入視覺特效 (半透明、發光)
+    - [ ] RWD 調整 (Mobile/iPad 適配)
+- [ ] **測試與部署**
+    - [ ] 單元測試 (關鍵邏輯)
+    - [ ] 整合測試
