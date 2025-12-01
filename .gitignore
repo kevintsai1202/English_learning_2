@@ -1,0 +1,14 @@
+# General
+.DS_Store
+Thumbs.db
+*.log
+tmp/
+temp/
+node_modules/
+.env
+
+# Editor directories and files
+.idea/
+.vscode/
+*.swp
+*.swo
